@@ -2,7 +2,7 @@
 
 ## 🖼️ Screenshots
 
-<img width="1470" height="956" alt="Screenshot 2025-10-08 at 12 18 24 PM" src="https://github.com/user-attachments/assets/38cd84df-1d96-450d-9237-78169fefe28b" />
+<img width="1470" height="956" alt="Screenshot 2025-10-08 at 12 22 22 PM" src="https://github.com/user-attachments/assets/423c29e1-6370-4ce3-9e9c-cfe14ee1c585" />
 
 ---
 
